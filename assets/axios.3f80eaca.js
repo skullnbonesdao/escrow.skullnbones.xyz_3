@@ -1,0 +1,1 @@
+import{b as i}from"./index.195840fb.js";import{a}from"./axios.422e0adb.js";const e=a.create({baseURL:"https://api.example.com"});var t=i(({app:o})=>{o.config.globalProperties.$axios=a,o.config.globalProperties.$api=e});export{e as api,t as default};
